@@ -1,0 +1,25 @@
+{
+  "name": "short-url",
+  "version": "1.0.0",
+  "description": "Shorten URL",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saifu-mullani/short-url.git"
+  },
+  "author": "Mohammedsaif Mullani",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/saifu-mullani/short-url/issues"
+  },
+  "homepage": "https://github.com/saifu-mullani/short-url#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.1.1",
+    "shortid": "^2.2.17"
+  }
+}
